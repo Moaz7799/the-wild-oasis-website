@@ -1,4 +1,4 @@
-import { UpdateReservationButton } from "@/app/_components/updateReservationButton";
+import { UpdateReservationButton } from "@/app/_components/UpdateReservationButton";
 import { updateReservationAction } from "@/app/_lib/actions";
 import { getBooking, getCabin } from "@/app/_lib/data-service";
 
